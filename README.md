@@ -3,7 +3,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/generated/poster-dark.svg">
-    <img src="assets/generated/poster-light.svg" width="600" alt="WANTED: Vaibhav Singh, the human in the loop. Bounty 7,924,480 tokens. Wanted for writing the readme before the code.">
+    <img src="assets/generated/poster-light.svg" width="600" alt="WANTED: Vaibhav Singh, the human in the loop. Bounty 7,928,576 tokens. Wanted for writing the readme before the code.">
   </picture>
 </p>
 
@@ -25,7 +25,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/generated/case-file-dark.svg">
-    <img src="assets/generated/case-file-light.svg" width="600" alt="Case file. 47% of commits after 9pm. 98% human-written, allegedly. 254 contributions this year.">
+    <img src="assets/generated/case-file-light.svg" width="600" alt="Case file. 47% of commits after 9pm. 98% human-written, allegedly. 255 contributions this year.">
   </picture>
 </p>
 
