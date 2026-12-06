@@ -1,0 +1,49 @@
+{
+  "login": "whyvaibhavv",
+  "name": "Vaibhav Singh",
+  "aka": "a.k.a. the human in the loop",
+  "utc_offset_minutes": 330,
+  "issued_by": "the agents",
+  "weapons": ["typescript", "next.js", "python", "fastapi", "postgres", "mongodb", "aws", "temporal"],
+  "links": [
+    { "id": "x", "label": "FOLLOW ON X", "sub": "@xVaibhavSingh", "url": "https://x.com/xVaibhavSingh", "bg": "#E4FF3D", "fg": "#0D0D0D", "tilt": -2.5 },
+    { "id": "linkedin", "label": "LINKEDIN", "sub": "in/vaibhavsingh8", "url": "https://www.linkedin.com/in/vaibhavsingh8/", "bg": "#2B3BFF", "fg": "#EEEAE0", "tilt": 1.8 },
+    { "id": "email", "label": "SAY HI", "sub": "vaibhavsinghr.08@gmail.com", "url": "mailto:vaibhavsinghr.08@gmail.com", "bg": "#FF3EA5", "fg": "#0D0D0D", "tilt": -1.2 }
+  ],
+  "latest_drop": { "enabled": false, "exclude": ["prompt-vault"] },
+  "exhibit_a": {
+    "repo": "looped",
+    "name": "LOOPED",
+    "tagline": "the year you became the middleware.",
+    "blurb": "your work year in review, for anyone who works with ai. local-first and open source.",
+    "url": "https://looped.whyvaibhavv.com",
+    "url_label": "looped.whyvaibhavv.com",
+    "command": "npx @whyvaibhavv/looped",
+    "bg": "#E4FF3D",
+    "cards": [
+      { "bg": "#0D0D0D", "fg": "#E4FF3D", "big": "LOOP", "big2": "ED", "small": "WORK EDITION" },
+      { "bg": "#EEEAE0", "fg": "#2B3BFF", "big": "23%", "big2": "HUMAN.", "small": "HUMANITY INDEX" },
+      { "bg": "#FF3EA5", "fg": "#0D0D0D", "big": "4,812", "big2": "EDITS", "small": "LGTM, DIDN'T LOOK" }
+    ]
+  },
+  "crimes": [
+    "approving 400 diffs he did not read",
+    "saying quick fix and meaning 3 days",
+    "naming a variable final_final_v2",
+    "shipping on a friday, on purpose",
+    "prompting make it better, no notes",
+    "arguing with an llm and losing",
+    "running out of tokens before lunch",
+    "deploying to prod to test it",
+    "pushing straight to main, again",
+    "saying please to the agent, every time",
+    "turning a 5 minute task into a framework",
+    "blaming the cache. it was not the cache.",
+    "writing the readme before the code",
+    "reviewing his own pr and approving it",
+    "getting lost on the way to the right file",
+    "opening 14 tabs of docs, reading none",
+    "it works on my machine, repeat offender",
+    "spawning 6 agents to rename a button"
+  ]
+}

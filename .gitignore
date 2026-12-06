@@ -1,0 +1,11 @@
+.DS_Store
+.portrait-tmp/
+.venv/
+__pycache__/
+*.jpg
+*.jpeg
+*.JPG
+*.heic
+*.HEIC
+*.png
+*.PNG
