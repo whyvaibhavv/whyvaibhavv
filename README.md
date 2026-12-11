@@ -3,7 +3,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/generated/poster-dark.svg">
-    <img src="assets/generated/poster-light.svg" width="600" alt="WANTED: Vaibhav Singh, the human in the loop. Bounty 7,928,576 tokens. Wanted for it works on my machine, repeat offender.">
+    <img src="assets/generated/poster-light.svg" width="600" alt="WANTED: Vaibhav Singh, the human in the loop. Bounty 7,928,576 tokens. Wanted for spawning 6 agents to rename a button.">
   </picture>
 </p>
 
