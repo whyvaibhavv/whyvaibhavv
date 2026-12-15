@@ -3,7 +3,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/generated/poster-dark.svg">
-    <img src="assets/generated/poster-light.svg" width="600" alt="WANTED: Vaibhav Singh, the human in the loop. Bounty 7,928,576 tokens. Wanted for naming a variable final_final_v2.">
+    <img src="assets/generated/poster-light.svg" width="600" alt="WANTED: Vaibhav Singh, the human in the loop. Bounty 7,928,576 tokens. Wanted for prompting make it better, no notes.">
   </picture>
 </p>
 
