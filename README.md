@@ -3,7 +3,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/generated/poster-dark.svg">
-    <img src="assets/generated/poster-light.svg" width="600" alt="WANTED: Vaibhav Singh, the human in the loop. Bounty 7,928,576 tokens. Wanted for arguing with an llm and losing.">
+    <img src="assets/generated/poster-light.svg" width="600" alt="WANTED: Vaibhav Singh, the human in the loop. Bounty 7,928,576 tokens. Wanted for running out of tokens before lunch.">
   </picture>
 </p>
 
