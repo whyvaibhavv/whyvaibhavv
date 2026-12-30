@@ -3,7 +3,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/generated/poster-dark.svg">
-    <img src="assets/generated/poster-light.svg" width="600" alt="WANTED: Vaibhav Singh, the human in the loop. Bounty 8,095,744 tokens. Wanted for spawning 6 agents to rename a button.">
+    <img src="assets/generated/poster-light.svg" width="600" alt="WANTED: Vaibhav Singh, the human in the loop. Bounty 8,132,608 tokens. Wanted for approving 400 diffs he did not read.">
   </picture>
 </p>
 
@@ -25,7 +25,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/generated/case-file-dark.svg">
-    <img src="assets/generated/case-file-light.svg" width="600" alt="Case file. 36% of commits after 9pm. 98% human-written, allegedly. 288 contributions this year.">
+    <img src="assets/generated/case-file-light.svg" width="600" alt="Case file. 30% of commits after 9pm. 98% human-written, allegedly. 297 contributions this year.">
   </picture>
 </p>
 
