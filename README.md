@@ -3,7 +3,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/generated/poster-dark.svg">
-    <img src="assets/generated/poster-light.svg" width="600" alt="WANTED: Vaibhav Singh, the human in the loop. Bounty 8,132,608 tokens. Wanted for saying quick fix and meaning 3 days.">
+    <img src="assets/generated/poster-light.svg" width="600" alt="WANTED: Vaibhav Singh, the human in the loop. Bounty 8,132,608 tokens. Wanted for naming a variable final_final_v2.">
   </picture>
 </p>
 
@@ -25,7 +25,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/generated/case-file-dark.svg">
-    <img src="assets/generated/case-file-light.svg" width="600" alt="Case file. 30% of commits after 9pm. 98% human-written, allegedly. 297 contributions this year.">
+    <img src="assets/generated/case-file-light.svg" width="600" alt="Case file. 30% of commits after 9pm. 98% human-written, allegedly. 0 contributions this year.">
   </picture>
 </p>
 
